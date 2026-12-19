@@ -1,7 +1,7 @@
-# ⚙️ MARK LVII (57)
-### The Ultimate Cross-Platform Personal AI Assistant — By FatihMakes
+# ⚙️ ULTRON
+### The Ultimate Cross-Platform Personal AI Assistant — By Auxoverse
 
-> 📺 **[Watch the full setup video on YouTube](https://www.youtube.com/@FatihMakes)**
+> 📺 **[Watch the full setup video on YouTube](https://www.youtube.com/@Auxoverse)**
 
 A real-time voice AI that can hear, see, speak, and control your computer — on any OS. Supports Windows, macOS, and Linux. Built on the Gemini Live API for native audio streaming, delivering zero subscriptions and total digital autonomy.
 
@@ -9,7 +9,7 @@ A real-time voice AI that can hear, see, speak, and control your computer — on
 
 ## ✨ Overview
 
-Mark LVI let you choose what runs the assistant. **Mark LVII gives it work that
+Mark LVI let you choose what runs the assistant. **ULTRON gives it work that
 carries on while you are not watching.**
 
 Say *"research this for ten minutes"* or *"tonight at two, compare these three"*
@@ -145,7 +145,7 @@ It's not just an assistant — it's an extension of your digital life.
 
 ---
 
-## 🆕 What's New in Mark LVII
+## 🆕 What's New in ULTRON
 
 No new dependency. Everything below is built from what the app already had: the
 Gemini ladder, the DuckDuckGo search the web tool already used, and PyQt.
@@ -154,7 +154,7 @@ Gemini ladder, the DuckDuckGo search the web tool already used, and PyQt.
 
 A voice assistant is bad at long work for one reason: the conversation is the only
 place anything happens, and a conversation cannot sit on one question for ten
-minutes. Mark LVII gives long work its own place.
+minutes. ULTRON gives long work its own place.
 
 *"Research the best budget 3D printers for ten minutes"* — the assistant says in one
 sentence that it has started, and you carry on talking. *"Tonight at 02:00, compare
@@ -794,7 +794,7 @@ It is held in memory only, deliberately: writing it to disk would make a fresh l
 | **LV** | Video on the HUD · model ladder with measured fallback · split settings drawers · trimmed bundled skill list |
 | **LVI** | Choose your engine · local & third-party models · Whisper + Piper in ~50 languages · language-following voice · ElevenLabs · tool budget for small models · verified outcomes instead of claimed ones · close an app by name · untrusted-content boundary · platform honesty on Wayland and macOS · hardened phone dashboard |
 | *shared* | The last five above also shipped to LIII, LIV and LV at the same time — moving up a Mark never loses them |
-| **LVII** | Background tasks · agents as files · deep research with quotes checked in code · one routine engine for briefing, check-ins, news watch and reminders · quiet hours · command-center HUD · 3-D reactor core · re-measured model ladder |
+| **ULTRON** | Background tasks · agents as files · deep research with quotes checked in code · one routine engine for briefing, check-ins, news watch and reminders · quiet hours · command-center HUD · 3-D reactor core · re-measured model ladder |
 | **LVIII+** | MCP tools · an approval policy for actions · event-driven proactivity · a knowledge folder · conversation history · interrupt by voice |
 
 ---
@@ -802,8 +802,8 @@ It is held in memory only, deliberately: writing it to disk would make a fresh l
 ## ⚡ Quick Start
 
 ```bash
-git clone https://github.com/FatihMakes/Mark-LVII.git
-cd Mark-LVII
+git clone https://github.com/Auxoverse/ultimate-ai.git
+cd ultimate-ai
 python setup.py        # installs deps for YOUR OS + the browser automation engine
 python main.py
 ```
@@ -837,7 +837,7 @@ python main.py
 ## 🗂️ Project Structure
 
 ```
-Mark LVII/
+ULTRON/
 ├── main.py                   # Core loop — Gemini Live session, audio I/O, viseme extraction, tool dispatch
 ├── ui.py                     # JarvisUI — what main.py builds and plugins receive as `player`;
 │                             #   re-exports every name the old single-file ui.py defined
@@ -988,7 +988,7 @@ Mark LVII/
 
 ## 🔒 Your Data
 
-Everything stays on your machine. There is no MARK server, no telemetry and no account.
+Everything stays on your machine. There is no ULTRON server, no telemetry and no account.
 
 | What | Where | Notes |
 |---|---|---|
@@ -1021,5 +1021,5 @@ Engineered by a developer building a real-world JARVIS-style assistant.
 
 | Platform | Link |
 | --- | --- |
-| YouTube | [@FatihMakes](https://www.youtube.com/@FatihMakes) |
-| Instagram | [@fatihmakes](https://www.instagram.com/fatihmakes) |
+| YouTube | [@Auxoverse](https://www.youtube.com/@Auxoverse) |
+| Instagram | [@auxoverse](https://www.instagram.com/auxoverse) |
